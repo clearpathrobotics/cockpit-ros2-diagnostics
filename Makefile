@@ -32,7 +32,7 @@ COCKPIT_REPO_FILES = \
 	$(NULL)
 
 COCKPIT_REPO_URL = https://github.com/cockpit-project/cockpit.git
-COCKPIT_REPO_COMMIT = 05ebe17a21e5110443677fdc8da837f100dce5cd # 373 + 15 commits
+COCKPIT_REPO_COMMIT = dab5c72711bb2c0d6ab8bd74bd1a43dd25ca103a # 375 + 21 commits
 
 $(COCKPIT_REPO_FILES): $(COCKPIT_REPO_STAMP)
 COCKPIT_REPO_TREE = '$(strip $(COCKPIT_REPO_COMMIT))^{tree}'
